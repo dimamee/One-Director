@@ -28,7 +28,7 @@ shap==0.54.1                 # risk score explanations
 
 # --- Configuration, validation ----------------------------------------------
 pydantic==2.14.3             # schemas for inputs, API, LLM output
-pydantic-settings==2.16.2    # settings and secrets from environment
+pydantic-settings==2.16.3    # settings and secrets from environment
 
 # --- API ---------------------------------------------------------------------
 fastapi==0.162.5             # REST API
