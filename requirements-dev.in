@@ -15,7 +15,7 @@
 pytest==9.2.0
 
 # --- Static analysis ---------------------------------------------------------
-ruff==0.17.4                 # lint + format, includes flake8-bandit (S) rules
+ruff==0.17.6                 # lint + format, includes flake8-bandit (S) rules
 mypy==2.4.1                  # type checking of src/
 bandit==1.9.4                # security linter
 
