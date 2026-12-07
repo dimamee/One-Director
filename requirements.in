@@ -31,7 +31,7 @@ pydantic==2.14.3             # schemas for inputs, API, LLM output
 pydantic-settings==2.16.2    # settings and secrets from environment
 
 # --- API ---------------------------------------------------------------------
-fastapi==0.162.5             # REST API
+fastapi==0.165.0             # REST API
 uvicorn==0.54.0              # ASGI server (without [standard] extras on purpose)
 PyJWT==2.15.1                # short-lived JWT access tokens (docs/access-control.md)
 argon2-cffi==25.1.0          # password hashing (argon2id)
