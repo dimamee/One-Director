@@ -27,7 +27,7 @@ scikit-learn==1.9.1          # Isolation Forest
 shap==0.54.1                 # risk score explanations
 
 # --- Configuration, validation ----------------------------------------------
-pydantic==2.14.3             # schemas for inputs, API, LLM output
+pydantic==2.14.4             # schemas for inputs, API, LLM output
 pydantic-settings==2.16.2    # settings and secrets from environment
 
 # --- API ---------------------------------------------------------------------
